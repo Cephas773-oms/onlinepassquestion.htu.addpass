@@ -1,0 +1,8 @@
+{
+  "name": "htu-past-questions-platform",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ]
+}
